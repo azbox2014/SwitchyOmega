@@ -1,0 +1,18 @@
+angular.module('omega').controller('AboutCtrl', function($scope, $rootScope, $modal, omegaDebug) {
+  var _;
+  $scope.downloadLog = omegaDebug.downloadLog;
+  $scope.reportIssue = omegaDebug.reportIssue;
+  $scope.showResetOptionsModal = function() {
+    return $modal.open({
+      templateUrl: 'partials/reset_options_confirm.html'
+    }).result.then(function() {
+      return omegaDebug.resetOptions();
+    });
+  };
+  try {
+    return $scope.version = omegaDebug.getProjectVersion();
+  } catch (error) {
+    _ = error;
+    return $scope.version = '?.?.?';
+  }
+});

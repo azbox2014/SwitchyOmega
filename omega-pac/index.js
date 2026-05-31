@@ -1,0 +1,11 @@
+module.exports = {
+  Conditions: require('./src/conditions'),
+  PacGenerator: require('./src/pac_generator'),
+  Profiles: require('./src/profiles'),
+  RuleList: require('./src/rule_list'),
+  ShexpUtils: require('./src/shexp_utils')
+};
+
+for (const [name, value] of Object.entries(require('./src/utils'))) {
+  module.exports[name] = value;
+}
