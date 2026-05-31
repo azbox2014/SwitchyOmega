@@ -58,7 +58,7 @@ The interface works great with `omega-target` as the back-end.
 containing an angular module `omegaTarget`. The module contains browser-dependent
 code to communicate with `omega-target` back-end, and other code retrieving
 browser-related state and information.
-See the `omega-target-chromium-extension/omega_target_web.coffee` file for an
+See the `omega-target-chromium-extension/src/js/omega_target_web.js` file for an
 example of such module.
 
 ## Targets
