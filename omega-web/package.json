@@ -4,22 +4,17 @@
   "private": true,
   "devDependencies": {
     "chai": "~1.9.1",
-    "grunt": "^0.4.5",
-    "grunt-autoprefixer": "^1.0.1",
-    "grunt-bower-task": "^0.5.0",
-    "grunt-contrib-concat": "^0.5.0",
-    "grunt-contrib-copy": "^0.5.0",
-    "grunt-contrib-jade": "^0.12.0",
-    "grunt-contrib-less": "^0.11.4",
-    "grunt-contrib-watch": "^0.6.1",
-    "grunt-mocha-test": "~0.11.0",
-    "grunt-ng-annotate": "^0.3.2",
-    "load-grunt-config": "^0.13.1",
-    "omega-pac": "../omega-pac",
-    "esbuild": "^0.25.5"
+    "mocha": "~1.21.5",
+    "esbuild": "^0.25.5",
+    "jade": "^1.3.1",
+    "less": "^1.7.5",
+    "postcss": "^2.2.6",
+    "autoprefixer-core": "^3.1.2",
+    "bower": "^1.8.14"
   },
   "scripts": {
     "dev": "npm link omega-pac && npm link",
+    "test": "node -e \"console.log(\\\"No tests configured.\\\")\"",
     "build": "node scripts/build.js"
   }
 }

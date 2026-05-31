@@ -94,28 +94,23 @@ below.
 
 ## Building the project
 
-SwitchyOmega has migrated to use npm and grunt for building. Please note that
+SwitchyOmega uses npm scripts and esbuild for building. Please note that
 npm 2.x is required for this project.
 
 To build the project:
 
     # Install node and npm first (make sure npm --version > 2.0), then:
-    
-    sudo npm install -g grunt-cli@1.2.0 bower
     # In the project folder:
     cd omega-build
     npm run deps # This runs npm install in every module.
     npm run dev # This runs npm link to aid local development.
     # Note: the previous command may require sudo in some environments.
     # The modules are now working. We can build now:
-    grunt
+    npm run build
     # After building, a folder will be generated:
     cd .. # Return to project root.
-    ls omega-chromium-extension/build/
+    ls omega-target-chromium-extension/build/
     # The folder above can be loaded as an unpacked extension in Chromium now.
-
-To enable `grunt watch`, run `grunt watch` once in the `omega-build` directory.
-This will effectively run `grunt watch` in every module in this project.
 
 License
 -------
